@@ -18,10 +18,6 @@ _CHA&#x2082;DS&#x2082;VASc-Score_
 
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/0ebc56e6-07bc-4163-a822-17979c458ec4)
 
-_HAS-BLED-Score_
-
-![hasbled](https://github.com/retconx/scoregdt/assets/97043467/9e472c08-9639-4259-97cc-90d3ae42ca47)
-
 _SCORE2_
 
 ![score2](https://github.com/retconx/scoregdt/assets/97043467/519dbea0-bc2f-411e-973b-82ce151a2516)
