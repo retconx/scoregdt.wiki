@@ -8,8 +8,6 @@
 
 * [GDT-Einstellungen](https://github.com/retconx/scoregdt/wiki/GDT%E2%80%90Einstellungen)
 
-* [Dosierungen verwalten](https://github.com/retconx/scoregdt/wiki/Dosierungen-verwalten)
-
 * [BenutzerInnen verwalten](https://github.com/retconx/scoregdt/wiki/BenutzerInnen-verwalten)
 
 * [LANR/Lizenzschllüssel](https://github.com/retconx/scoregdt/wiki/LANR-Lizenzschlüssel)
