@@ -8,7 +8,7 @@ https://github.com/retconx/scoregdt/releases/download/v1.0.0/ScoreGDT.tar.xz
 
 # 2. zip-Dateien entpacken
 ## Windows
-zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann InrGDT als ausführbare Datei "scolregdt.exe" gestartet werden.
+zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann ScoreGDT als ausführbare Datei "scolregdt.exe" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 ## MacOS
@@ -16,9 +16,9 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann InrGDT als ausführbare Datei "scoregdt" gestartet werden.
+tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann ScoreGDT als ausführbare Datei "scoregdt" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
 Nach dem erstmaligen Start von ScoreGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.
-Alternativ können z. B. bei Verwendung von InrGDT an mehreren Arbeitsplätzen die Grundeinstellungen aus einer bereits bestehenden Konfiguration importiert werden (siehe [Einstellungen importieren und exportieren](https://github.com/retconx/scoregdt/wiki/Einstellungen-importieren-und-exportieren)).
+Alternativ können z. B. bei Verwendung von ScoreGDT an mehreren Arbeitsplätzen die Grundeinstellungen aus einer bereits bestehenden Konfiguration importiert werden (siehe [Einstellungen importieren und exportieren](https://github.com/retconx/scoregdt/wiki/Einstellungen-importieren-und-exportieren)).
