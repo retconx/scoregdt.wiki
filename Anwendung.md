@@ -3,4 +3,6 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/17c395b0-7528-4a66-b074-b407f8a33d2b)
 
-<br />
+![wells](https://github.com/retconx/scoregdt/assets/97043467/98def083-1426-453e-bd48-e734d7ccb248)
+
+
