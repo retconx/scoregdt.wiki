@@ -1,5 +1,5 @@
 Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte Liste der zur Verfügung stehenden Scores an. Nach Auswahl des entsprechenden Radiobuttons und Klick auf den Ok-Button öffnet sich das Eingabeformular des ausgewählten Scores.
-<br />_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an entgegengenommen._
+<br />_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/17c395b0-7528-4a66-b074-b407f8a33d2b)
 
