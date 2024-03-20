@@ -1,10 +1,10 @@
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/scoregdt/releases/download/v1.0.0/ScoreGDT.zip
+_Demnächst verfügbar..._
 ## MacOS
-https://github.com/retconx/scoregdt/releases/download/v1.0.0/ScoreGDT.app.zip
+_Demnächst verfügbar..._
 ## Linux
-https://github.com/retconx/scoregdt/releases/download/v1.0.0/ScoreGDT.tar.xz
+_Demnächst verfügbar..._
 
 # 2. zip-Dateien entpacken
 ## Windows
