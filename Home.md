@@ -14,7 +14,7 @@ _Score-Auswahl_
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/802da8b1-d3a5-4504-98ba-2577ef210eeb)
 
-_CHA&#x2082;DS&#x2082;VASc-Score_
+_CHA&#x2082;DS&#x2082;-VASc-Score_
 
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/0ebc56e6-07bc-4163-a822-17979c458ec4)
 
