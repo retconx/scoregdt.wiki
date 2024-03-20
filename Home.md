@@ -10,7 +10,7 @@ _Beispiel-Video T2med_
 
 https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f5ff17284
 
-_Score-Auswahl_
+_Score-Auswahl (weitere sollen folgen)_
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/802da8b1-d3a5-4504-98ba-2577ef210eeb)
 
