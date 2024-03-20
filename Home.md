@@ -12,7 +12,7 @@ https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f
 
 <br /><br />_Score-Auswahl (weitere sollen folgen)_
 
-![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/802da8b1-d3a5-4504-98ba-2577ef210eeb)
+![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/ba1d1414-1964-432f-ba4d-f423135f259c)
 
 <br /><br />_CHA&#x2082;DS&#x2082;-VASc-Score_
 
