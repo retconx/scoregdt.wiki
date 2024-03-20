@@ -25,6 +25,6 @@
 * [Kosten](https://github.com/retconx/scoregdt/wiki/Kosten)
 
 * [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/scoregdt/wiki/PVS%E2%80%90spezifische-GDT%E2%80%90Einstellungen)
-    * [T2med](https://github.com/retconx/scoregdt/wiki/GDT%E2%80%90Einstellungen-für-T2med)
+    * [T2med](https://github.com/retconx/scoregdt/wiki/GDT%E2%80%90Einstellungen-f%C3%BCr-T2med)
 
 
