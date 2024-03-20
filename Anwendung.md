@@ -3,7 +3,7 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/17c395b0-7528-4a66-b074-b407f8a33d2b)
 
-Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt. Unterhalb davon kann dass Score-Formular ausgefüllt werden. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt.
+Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt. Unterhalb davon kann dass Score-Formular ausgefüllt werden. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt. Gegebenenfalls wird unter dem Ergebnis-Textfeld die Gruppenbox _Auswertung_ angezeigt, in der das berechnete Ergebnis 
 
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/98def083-1426-453e-bd48-e734d7ccb248)
 
