@@ -10,13 +10,16 @@ _Beispiel-Video T2med_
 
 https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f5ff17284
 
+
 _Score-Auswahl (weitere sollen folgen)_
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/802da8b1-d3a5-4504-98ba-2577ef210eeb)
 
+
 _CHA&#x2082;DS&#x2082;-VASc-Score_
 
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/9f100457-b1ed-475b-86de-15f2fcd02095)
+
 
 _SCORE2_
 
