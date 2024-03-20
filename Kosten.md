@@ -12,4 +12,4 @@ Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausfü
 **Lizenzvereinbarung (EULA):** Vor der Anforderung eines Lizenzschlüssels lesen Sie bitte die [Endnutzer-Lizenzvereinbarung](https://gdttools.de/Lizenzvereinbarung_ScoreGDT.pdf), von deren Zustimmung bei der Nutzung von ScoreGDT ausgegangen wird.
 
 ## Hinweis für IT-Betreuungsfirmen
-Für Test- und Präsentationszwecke kann eine Pseudolizenz verwendet werden. ScoreGDT ist damit voll funktionsfähig mit der Einschränkung, dass nur eine ID z. B. eines Testpatienten verwendet werden kann. Diese ID muss als Programmstartargument im Format _patid[ID]_ übergeben werden, wobei _[ID]_ der ID entspricht.
+Für Test- und Präsentationszwecke kann eine Pseudolizenz verwendet werden. ScoreGDT ist damit voll funktionsfähig mit der Einschränkung, dass nur eine ID z. B. eines Testpatienten verwendet werden kann. Diese ID muss als Programmstartargument im Format _patid[ID]_ übergeben werden, wobei _[ID]_ der Patienten-ID entspricht.
