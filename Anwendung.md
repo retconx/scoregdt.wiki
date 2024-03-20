@@ -5,6 +5,7 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 
 Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt.
 <br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt. Gegebenenfalls wird unter dem Ergebnis-Textfeld die Gruppenbox _Auswertung_ angezeigt, in dem die Einordnung des berechneten Ergebnisses entsprechend grün hervorgehoben wird.
+<br />Nach Auswahl des Dokumentationsdatum und der dokumentierenden Person werden die erhobenen Daten durch Klick auf _Daten senden_ an das PVS übertragen.
 
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/98def083-1426-453e-bd48-e734d7ccb248)
 
