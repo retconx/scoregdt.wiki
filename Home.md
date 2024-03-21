@@ -1,5 +1,3 @@
-### Das Wiki befindet sich im Aufbau... ###
-
 **Willkommen im ScoreGDT Wiki**
 
 ScoreGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Dokumentation medizinischer Scores via GDT-Schnittstelle in ein beliebiges Praxisverwaltungssystem.
