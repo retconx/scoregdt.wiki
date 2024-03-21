@@ -19,5 +19,6 @@ https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/9f100457-b1ed-475b-86de-15f2fcd02095)
 
 <br /><br />_SCORE2-OP-Score_
+
 ![score2Op](https://github.com/retconx/scoregdt/assets/97043467/ae158563-1219-4200-8b4a-0c4ae69d7b8d)
 
