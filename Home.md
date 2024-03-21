@@ -8,7 +8,8 @@ _Beispiel-Video T2med_
 
 https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f5ff17284
 
-<br /><br />_Score-Auswahl (weitere sollen folgen)_
+<br /><br />_Score-Auswahl (weitere sollen folgen)
+<br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)_
 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/ba1d1414-1964-432f-ba4d-f423135f259c)
 
