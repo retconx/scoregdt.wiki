@@ -5,7 +5,7 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 
 Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt.
 <br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt.
-<br />Wurde die Option _Bereichsgrenzen erzwingen_ in den Allgemeinen Einstellungen aktiviert, erfolgt eine Meldung, falls ein Textfeld außerhalb der angegebenen Bereichsgrenzen ausgefüllt wurde. Wurde die Option nicht aktiviert, wird der Textfeldinhalt automatisch zur nächst liegenden Bereichsgrenze korrigiert.
+<br />Wurde die Option _Bereichsgrenzen erzwingen_ in den Allgemeinen Einstellungen aktiviert, erfolgt eine entsprechender Hinweis, falls ein Textfeld außerhalb der angegebenen Bereichsgrenzen ausgefüllt wurde. Wurde die Option nicht aktiviert, wird der Textfeldinhalt automatisch zur nächst liegenden Bereichsgrenze korrigiert.
 <br />Gegebenenfalls wird unter dem Ergebnis-Textfeld die Gruppenbox _Auswertung_ angezeigt, in dem die Einordnung des berechneten Ergebnisses entsprechend grün hervorgehoben wird.
 <br />Nach Auswahl des Dokumentationsdatum und der dokumentierenden Person werden die erhobenen Daten durch Klick auf _Daten senden_ an das PVS übertragen.
 
