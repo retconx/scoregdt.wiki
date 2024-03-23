@@ -15,7 +15,7 @@ https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f
 
 <br /><br />_CHA&#x2082;DS&#x2082;-VASc-Score_
 
-![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/9f100457-b1ed-475b-86de-15f2fcd02095)
+![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e91bd90f-f3f7-4bba-a5bd-1ace2086c968)
 
 <br /><br />_SCORE2-OP-Score_
 
