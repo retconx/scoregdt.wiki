@@ -4,7 +4,9 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 ![scoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/cf35f661-c46e-44e3-9bb7-d50484005833)
 
 Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt.
-<br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt. Gegebenenfalls wird unter dem Ergebnis-Textfeld die Gruppenbox _Auswertung_ angezeigt, in dem die Einordnung des berechneten Ergebnisses entsprechend grün hervorgehoben wird.
+<br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt.
+<br />Wurde die Option _Bereichsgrenzen erzwingen_ in den Allgemeinen Einstellungen aktiviert, erfolgt eine Meldung, falls ein Textfeld außerhalb der angegebenen Bereichsgrenzen ausgefüllt wurde. Wurde die Option nicht aktiviert, wird der Textfeldinhalt automatisch zur nächst liegenden Bereichsgrenze korrigiert.
+<br />Gegebenenfalls wird unter dem Ergebnis-Textfeld die Gruppenbox _Auswertung_ angezeigt, in dem die Einordnung des berechneten Ergebnisses entsprechend grün hervorgehoben wird.
 <br />Nach Auswahl des Dokumentationsdatum und der dokumentierenden Person werden die erhobenen Daten durch Klick auf _Daten senden_ an das PVS übertragen.
 
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/12007c50-b0a8-4ec9-a9d6-41e980f48f3d)
