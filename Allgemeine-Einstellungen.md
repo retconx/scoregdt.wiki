@@ -9,3 +9,6 @@ Ist dieses Häkchen gesetzt, wird für die Berechnung des Scores das Einhalten e
 # Beispiel
 ![einstellungenAllgemein](https://github.com/retconx/scoregdt/assets/97043467/82ea72eb-d483-4b3f-b435-136e6d6bf392)
 
+![standardScoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/0bfc7f97-13e0-4fec-9e9c-89d5f081a32d)
+
+
