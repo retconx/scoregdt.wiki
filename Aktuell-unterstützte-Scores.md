@@ -2,7 +2,7 @@
 * qSofa
 
 # Kardiologie
-* CHA&#x2022;DS&#x2022;-VASc
+* CHA&#x2082;DS&#x2082;-VASc
 * HAS-BLED
 * SCORE2
 * SCORE2-OP
