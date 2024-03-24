@@ -1,18 +1,18 @@
-# Infektiologie
+## Infektiologie
 * qSofa
 
-# Kardiologie
+## Kardiologie
 * CHA&#x2082;DS&#x2082;-VASc
 * HAS-BLED
 * SCORE2
 * SCORE2-OP
 
-# Neurologie
+## Neurologie
 * Epworth Sleepiness Scale (ESS)
 
-# Orthopädie
+## Orthopädie
 * Therapieschwelle Osteoporose (gemäß DVO-Leitlinien 2023)
 
-# Pneumologie
+## Pneumologie
 * CRB-65
 * Wells
