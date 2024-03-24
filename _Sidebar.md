@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/retconx/scoregdt/wiki)
 
+* [Aktuell unterstützte Scores](https://github.com/retconx/scoregdt/wiki/Aktuell-unterstützte-Scores)
+
 * [Download und Einrichtung](https://github.com/retconx/scoregdt/wiki/Download-und-Einrichtung)
 
 * [Allgemeine Einstellungen](https://github.com/retconx/scoregdt/wiki/Allgemeine-Einstellungen)
