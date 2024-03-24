@@ -6,7 +6,7 @@ ScoreGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Do
 
 _Beispiel-Video T2med_
 
-https://github.com/retconx/scoregdt/assets/97043467/9d467cb5-473d-4d5d-b808-c24f5ff17284
+https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb273719389
 
 <br /><br />_Score-Auswahl (weitere sollen folgen)
 <br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)_
