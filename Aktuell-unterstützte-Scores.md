@@ -1,5 +1,5 @@
 ## Infektiologie
-* qSofa
+* qSOFA
 
 ## Kardiologie
 * CHA&#x2082;DS&#x2082;-VASc
