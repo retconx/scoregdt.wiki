@@ -9,6 +9,7 @@
 
 ## Neurologie
 * Epworth Sleepiness Scale (ESS)
+* MMST
 
 ## Orthopädie
 * Therapieschwelle Osteoporose (gemäß DVO-Leitlinien 2023)
@@ -18,5 +19,4 @@
 * Wells
 
 ## _In Arbeit_
-* _MMST_
 * _sv-MADRS_
