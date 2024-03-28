@@ -3,7 +3,7 @@
 ScoreGDT ist eine eigenständig plattformunabhängig lauffähige Software zur Dokumentation medizinischer Scores via GDT-Schnittstelle in ein beliebiges Praxisverwaltungssystem.
 <br /><br />**Wichtige Hinweise:**
 * ScoreGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
-* Für die Richtigkeit der Score-Berechnungen durch ScoreGD sowie für daraus abgeleitete medizinische, diagnostische oder therapeutische Konsequenzen und eventuelle gesundheitliche oder finanzielle Schäden wird keine Haftung übernommen.
+* Für die Richtigkeit der Score-Berechnungen durch ScoreGDT sowie für daraus abgeleitete medizinische, diagnostische oder therapeutische Konsequenzen und eventuelle gesundheitliche oder finanzielle Schäden wird keine Haftung übernommen.
 
 
 _Beispiel-Video T2med_
