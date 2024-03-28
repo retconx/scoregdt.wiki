@@ -1,3 +1,7 @@
+**Wichtige Hinweise:**
+* ScoreGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
+* Für die Richtigkeit der Score-Berechnungen durch ScoreGDT sowie für daraus abgeleitete medizinische, diagnostische oder therapeutische Konsequenzen und eventuell verursachte gesundheitliche oder finanzielle Schäden wird keine Haftung übernommen.
+
 # 1. Release-Download:
 ## Windows
 https://github.com/retconx/scoregdt/releases/download/v1.3.2/ScoreGDT.zip
