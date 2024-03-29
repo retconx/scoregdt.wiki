@@ -14,7 +14,7 @@ https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb2
 <br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
 ![Bildschirmfoto 2024-03-29 um 10 50 56](https://github.com/retconx/scoregdt/assets/97043467/c59c6de7-2f7b-49f1-ba54-d1a02baef5f3)
 
-<br /><br />_CHA&#x2082;DS&#x2082;-VASc-Score_
+_CHA&#x2082;DS&#x2082;-VASc-Score_
 
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e91bd90f-f3f7-4bba-a5bd-1ace2086c968)
 
