@@ -22,3 +22,4 @@
 
 ## _In Arbeit_
 
+<br /><br />Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
