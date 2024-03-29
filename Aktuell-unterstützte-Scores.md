@@ -11,7 +11,7 @@
 * Epworth Sleepiness Scale (ESS)
 * MMST
 * sv-MADRS
-
+* PHQ-9
 ## Orthopädie
 * Therapieschwelle Osteoporose (gemäß DVO-Leitlinien 2023)
 
