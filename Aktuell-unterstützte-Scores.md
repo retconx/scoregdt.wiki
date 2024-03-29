@@ -15,9 +15,9 @@
 * Therapieschwelle Osteoporose (gemäß DVO-Leitlinien 2023)
 
 ## Pneumologie
+* 4PEPS
 * CRB-65
 * Wells
 
 ## _In Arbeit_
 * _sv-MADRS_
-* _4PEPS_
