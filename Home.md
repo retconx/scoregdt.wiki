@@ -11,7 +11,6 @@ _Beispiel-Video T2med_
 https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb273719389
 
 <br /><br />_Score-Auswahl_
-
 ![Bildschirmfoto 2024-03-29 um 10 31 35](https://github.com/retconx/scoregdt/assets/97043467/d6f75e51-d0c3-4655-9e0a-3944895b0b9b)
 
 [Aktuell unterstützte Scores](https://github.com/retconx/scoregdt/wiki/Aktuell-unterst%C3%BCtzte-Scores)
