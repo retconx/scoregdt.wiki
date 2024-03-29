@@ -12,7 +12,6 @@ https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb2
 
 <br /><br />_Score-Auswahl_
 ![Bildschirmfoto 2024-03-29 um 10 50 56](https://github.com/retconx/scoregdt/assets/97043467/c59c6de7-2f7b-49f1-ba54-d1a02baef5f3)
-
 [Aktuell unterstützte Scores](https://github.com/retconx/scoregdt/wiki/Aktuell-unterst%C3%BCtzte-Scores)
 <br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
 
