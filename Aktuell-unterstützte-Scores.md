@@ -4,6 +4,7 @@
 ## Kardiologie
 * CHA&#x2082;DS&#x2082;-VASc
 * HAS-BLED
+* Marburger Herz-Score
 * SCORE2
 * SCORE2-OP
 
