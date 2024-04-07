@@ -11,5 +11,8 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/12007c50-b0a8-4ec9-a9d6-41e980f48f3d)
 
+### Score-Favoriten
+
+
 
 
