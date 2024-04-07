@@ -12,7 +12,9 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/12007c50-b0a8-4ec9-a9d6-41e980f48f3d)
 
 ### Score-Favoriten
+Werden nicht alle verfügbaren Scores benötigt bzw. sollen in der Score-Auswahl bei Programmstart aus Übersichtsgründen nicht alle verfügbaren Scores angezeigt werden, können über den Menüpunkt _Favoriten verwalten_ (Menü _Score_) die regelmäßig verwendeten Scores ausgewählt werden.
 
+![einstellungenFavoriten](https://github.com/retconx/scoregdt/assets/97043467/e7df1c07-2af5-4f59-b49f-3009419eb7db)
 
 
 
