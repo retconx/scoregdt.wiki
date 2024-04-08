@@ -1,7 +1,7 @@
 ## Infektiologie
-* qSOFA
 * Centor-Score
 * McIsaac-Score
+* qSOFA
 
 ## Kardiologie
 * CHA&#x2082;DS&#x2082;-VASc
