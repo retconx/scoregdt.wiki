@@ -1,3 +1,6 @@
+## Endokrinologie
+* TI-RADS
+
 ## Infektiologie
 * Centor-Score
 * McIsaac-Score
