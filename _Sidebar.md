@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/retconx/scoregdt/wiki)
 
-* ![Bildschirmfoto 2024-04-12 um 18 07 00](https://github.com/retconx/scoregdt/assets/97043467/4129057c-c421-45b0-a2b9-08b389bafc33)
+* [Aktuell unterstützte Scores)
 
 * [Download und Einrichtung](https://github.com/retconx/scoregdt/wiki/Download-und-Einrichtung)
 
