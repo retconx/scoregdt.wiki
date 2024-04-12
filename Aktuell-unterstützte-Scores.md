@@ -1,5 +1,5 @@
 ## Endokrinologie
-* TI-RADS
+* ACR TI-RADS
 
 ## Infektiologie
 * Centor-Score
