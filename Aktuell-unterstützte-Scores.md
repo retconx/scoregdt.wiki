@@ -4,6 +4,9 @@
 ## Endokrinologie
 * ACR TI-RADS
 
+## Gynäkologie
+* Bishop-Score
+
 ## Infektiologie
 * Centor-Score
 * McIsaac-Score
@@ -29,6 +32,9 @@
 * 4PEPS
 * CRB-65
 * Wells
+
+## Pädiatrie
+* APGAR-Score
 
 ## _In Arbeit_
 
