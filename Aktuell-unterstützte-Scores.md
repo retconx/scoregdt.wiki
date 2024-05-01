@@ -4,6 +4,10 @@
 ## Endokrinologie
 * ACR TI-RADS
 
+## Gastroenterologie
+* Child-Pugh-Score
+* MELD 2016
+
 ## Gynäkologie
 * Bishop-Score
 
@@ -18,6 +22,9 @@
 * Marburger Herz-Score
 * SCORE2
 * SCORE2-OP
+
+## Nephrologie
+* CKD-EPI 2021
 
 ## Neurologie
 * Epworth Sleepiness Scale (ESS)
