@@ -38,6 +38,8 @@
 
 ## Pneumologie
 * 4PEPS
+* ACT
+* CAT
 * CRB-65
 * Wells
 
@@ -45,7 +47,5 @@
 * APGAR-Score
 
 ## _In Arbeit_
-* CAT
-* ACT
 
 <br />Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
