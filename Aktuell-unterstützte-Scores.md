@@ -1,5 +1,5 @@
 ## Angiologie
-* Wells-Score TVT
+* Wells TVT
 
 ## Endokrinologie
 * ACR TI-RADS
