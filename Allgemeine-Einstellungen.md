@@ -8,6 +8,9 @@ Ist dieses Häkchen gesetzt, wird für die Berechnung des Scores das Einhalten e
 
 # Update
 
+## Updater-Pfad
+Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Näheres finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
+
 # Beispiel
 ![einstellungenAllgemein](https://github.com/retconx/scoregdt/assets/97043467/a0ec29d4-756e-4d19-90c9-26314c9e0a3d)
 
