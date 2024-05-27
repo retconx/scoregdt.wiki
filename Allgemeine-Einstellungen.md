@@ -18,6 +18,4 @@ Ist dieses Häkchen gesetzt, prüft ScoreGDT bei jedem Programmstart, ob eine ne
 ![einstellungenAllgemein](https://github.com/retconx/scoregdt/assets/97043467/081484c2-7fad-4bf7-a5f6-9f190af871ba)
 
 
-![standardScoreauswahl](https://github.com/retconx/scoregdt/assets/97043467/0bfc7f97-13e0-4fec-9e9c-89d5f081a32d)
-
 
