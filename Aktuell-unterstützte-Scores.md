@@ -46,6 +46,9 @@
 ## Pädiatrie
 * APGAR-Score
 
+## Rheumatologie 
+* ACR/EULAR RA
+
 ## _In Arbeit_
 
 <br />Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
