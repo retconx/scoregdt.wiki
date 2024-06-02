@@ -20,6 +20,5 @@ _Score-Formular_
 
 _Score-Ergebnis als PDF-Datei_
 
-![IMG_0899](https://github.com/retconx/scoregdt/assets/97043467/4633e2cf-8ad6-4cf7-87cc-c2c73f6ef15d)
-
+![Bildschirmfoto 2024-06-02 um 20 37 00](https://github.com/retconx/scoregdt/assets/97043467/255f0525-11aa-4f9e-bab9-95e5f9ebe5c3)
 
