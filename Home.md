@@ -15,6 +15,7 @@ https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb2
 ![Bildschirmfoto 2024-05-06 um 21 08 43](https://github.com/retconx/scoregdt/assets/97043467/f7a51f5c-780f-4790-a6ba-9f8d2b6096a9)
 
 _Score-Formular_
+
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e4d99b0b-e8a2-4eba-bbd8-7af4c2d4e300)
 
 
