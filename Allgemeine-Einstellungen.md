@@ -1,7 +1,7 @@
 # Einrichtung/Praxis
 
 ## Name
-Hier kann der Name der Einrichtung/Praxis eingetragen werden. Dieser erscheint auf dem PDF-Marcumarplan.
+Hier kann der Name der Einrichtung/Praxis eingetragen werden.
 
 ## Auf PDF übernehmen
 Ist dieses Häkchen gesetzt, wird der Name der Einrichtung/Praxis auf der optional erzeugten PDF-Datei des. Score-Ergebnisses übernommen.
