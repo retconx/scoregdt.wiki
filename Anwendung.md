@@ -9,7 +9,7 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 <br />Gegebenenfalls wird unter dem Ergebnis-Textfeld die Gruppenbox _Auswertung_ angezeigt, in dem die Einordnung des berechneten Ergebnisses entsprechend grün hervorgehoben wird.
 <br />Nach Auswahl des Dokumentationsdatum und der dokumentierenden Person werden die erhobenen Daten durch Klick auf _Daten senden_ an das PVS übertragen.
 
-![wells](https://github.com/retconx/scoregdt/assets/97043467/12007c50-b0a8-4ec9-a9d6-41e980f48f3d)
+![wells](https://github.com/retconx/scoregdt/assets/97043467/d9f984ef-892c-4af6-bf01-50864887c043)
 
 ### Score-Favoriten
 Werden nicht alle verfügbaren Scores benötigt bzw. sollen in der Score-Auswahl bei Programmstart aus Übersichtsgründen nicht alle verfügbaren Scores angezeigt werden, können über den Menüpunkt _Favoriten verwalten_ (Menü _Score_) die regelmäßig verwendeten Scores festgelegt werden.
