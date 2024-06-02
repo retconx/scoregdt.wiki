@@ -18,4 +18,6 @@ _Score-Formular_
 
 ![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e4d99b0b-e8a2-4eba-bbd8-7af4c2d4e300)
 
+_Score-Ergebnis als PDF-Datei_
 
+![Bildschirmfoto 2024-06-02 um 16 28 27](https://github.com/retconx/scoregdt/assets/97043467/1a952ea7-ac73-4b90-8432-fd621dc28455)
