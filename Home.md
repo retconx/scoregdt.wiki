@@ -14,9 +14,7 @@ https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb2
 <br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
 ![Bildschirmfoto 2024-05-06 um 21 08 43](https://github.com/retconx/scoregdt/assets/97043467/f7a51f5c-780f-4790-a6ba-9f8d2b6096a9)
 
-![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e91bd90f-f3f7-4bba-a5bd-1ace2086c968)
+_Score-Formular_
+![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e4d99b0b-e8a2-4eba-bbd8-7af4c2d4e300)
 
-<br /><br />_SCORE2-OP-Score_
-
-![score2Op](https://github.com/retconx/scoregdt/assets/97043467/ae158563-1219-4200-8b4a-0c4ae69d7b8d)
 
