@@ -3,8 +3,8 @@
 ## Name
 Hier kann der Name der Einrichtung/Praxis eingetragen werden. Dieser erscheint auf dem PDF-Marcumarplan.
 
-## Bereichsgrenzen erzwingen
-Ist dieses Häkchen gesetzt, wird für die Berechnung des Scores das Einhalten eventuell vorhandener Bereichsgrenzen erzwungen. Liegen eingetragene Werte außerhalb der Grenzen, kann der Score nicht berechnet werden und es erscheint ein entsprechender Hinweis.
+## Auf PDF übernehmen
+Ist dieses Häkchen gesetzt, wird der Name der Einrichtung/Praxis auf der optional erzeugten PDF-Datei übernommen.
 
 # Scores
 
