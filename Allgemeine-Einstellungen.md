@@ -23,7 +23,7 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 Ist dieses Häkchen gesetzt, prüft ScoreGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
 
 # Beispiel
-![einstellungenAllgemein](https://github.com/retconx/scoregdt/assets/97043467/2735a828-6f34-4765-a568-78f25012af62)
+![einstellungenAllgemein](https://github.com/retconx/scoregdt/assets/97043467/ac2ad74c-be3a-44d5-afcc-a183dbd61d9d)
 
 
 
