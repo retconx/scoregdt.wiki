@@ -6,7 +6,7 @@
 
 ![t2medAnzeigeVonBefunden](https://github.com/retconx/scoregdt/assets/97043467/0b19a060-4ebb-4f71-9cd0-09b993ca3e50)
 
-![t2medÜbernahmeVonBefunden](https://github.com/retconx/scoregdt/assets/97043467/a909599a-47dc-414c-ad38-b99bbdddf8ed)
+![t2medÜbernahmeVonBefunden](https://github.com/retconx/scoregdt/assets/97043467/83d284d5-5e23-4e26-8625-d31019090a92)
 
 **Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu ScoreGDT.app, wird als Parameter eingetragen:
 ![Bildschirmfoto 2024-03-20 um 10 20 09](https://github.com/retconx/scoregdt/assets/97043467/59b3c6b0-0372-44e1-9d7a-ec61524a6f56)
