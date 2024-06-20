@@ -11,10 +11,6 @@ _Beispiel-Video T2med_
 
 https://github.com/retconx/scoregdt/assets/97043467/bc469581-0c7d-4301-8392-f0c0e75c2113
 
-
-
-https://github.com/retconx/scoregdt/assets/97043467/725d3df0-379f-4403-add2-3cb273719389
-
 <br /><br />_Score-Auswahl_ ([Aktuell unterstützte Scores](https://github.com/retconx/scoregdt/wiki/Aktuell-unterst%C3%BCtzte-Scores))
 <br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
 ![Bildschirmfoto 2024-05-06 um 21 08 43](https://github.com/retconx/scoregdt/assets/97043467/f7a51f5c-780f-4790-a6ba-9f8d2b6096a9)
