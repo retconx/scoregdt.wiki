@@ -28,6 +28,7 @@
 * CKD-EPI 2021
 
 ## Neurologie
+* DemTect
 * Epworth Sleepiness Scale (ESS)
 * MMST
 * PHQ-9
