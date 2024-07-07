@@ -7,6 +7,7 @@
 ## Gastroenterologie
 * Child-Pugh-Score
 * MELD 2016
+* Morbus Crohn-Aktivitätsindex (CDAI)
 
 ## Gynäkologie
 * Bishop-Score
