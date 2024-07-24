@@ -6,6 +6,7 @@
 
 ## Gastroenterologie
 * Child-Pugh-Score
+* FIB-4
 * MELD 2016
 * Morbus Crohn-Aktivitätsindex (CDAI)
 
