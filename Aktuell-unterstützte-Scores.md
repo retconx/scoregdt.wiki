@@ -51,6 +51,7 @@
 * APGAR-Score
 
 ## Rheumatologie 
+* ACR/EULAR PMR
 * ACR/EULAR RA
 
 _In Planung:_
