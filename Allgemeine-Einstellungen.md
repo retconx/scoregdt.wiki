@@ -14,7 +14,7 @@ Ist dieses Häkchen gesetzt, wird der Name der Einrichtung/Praxis in die optiona
 ## Bereichsgrenzen erzwingen
 Ist dieses Häkchen gesetzt, wird für die Berechnung des Scores das Einhalten eventuell vorhandener Bereichsgrenzen erzwungen. Liegen eingetragene Werte außerhalb der Grenzen, kann der Score nicht berechnet werden und es erscheint ein entsprechender Hinweis.
 
-# Update
+# Updates
 
 ## Updater-Pfad
 Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
