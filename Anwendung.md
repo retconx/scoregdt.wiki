@@ -1,4 +1,5 @@
 Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte Liste der zur Verfügung stehenden bzw. der als Favoriten festgelegten Scores an (siehe unten). Nach Auswahl des entsprechenden Radiobuttons und Klick auf den Ok-Button öffnet sich das Eingabeformular des ausgewählten Scores.
+Zur Funktion des Buttons _Scoreauswahl für Trendberechnung_ siehe unten.
 <br />_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 
 ![scoreauswahl](https://github.com/user-attachments/assets/2a0a1991-cc8f-468a-96da-3001dc887652)
