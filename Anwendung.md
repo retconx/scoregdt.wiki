@@ -17,9 +17,11 @@ ScoreGDT bietet die Möglichkeit, für die letzten drei Ergebnisse und Interpret
 
 ![scoreauswahlTrendberechnung](https://github.com/user-attachments/assets/0258bedd-3079-4fc0-99f8-335331886c02)
 
-Nach Klick auf _Ok_ erscheint ein Dialogfenster mit dem Ergebnis der Trendberechnung, das durch Klick auf den Button _Senden_ in Form einer PDF-Datei an das PVS übertragen werden kann. 
+Nach Klick auf _Ok_ erscheint ein Dialogfenster mit dem Ergebnis der Trendberechnung. Die Trends werden dabei nach medizinischer Fachrichtung sortiert dargestellt.
 
 ![scoreTrend](https://github.com/user-attachments/assets/adc50520-da1f-434c-890b-d39fd0218f13)
+
+Durch Klick auf den Button _Senden_ können die Trends in Form einer PDF-Datei an das PVS übertragen werden. 
 
 ![Bildschirmfoto 2024-11-06 um 23 32 12](https://github.com/user-attachments/assets/bf6e28c2-9939-4d3e-93cf-9bf55e2a2cb1)
 
