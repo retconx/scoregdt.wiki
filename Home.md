@@ -23,3 +23,6 @@ _Score-Ergebnis als PDF-Datei_
 
 ![Bildschirmfoto 2024-06-02 um 20 37 00](https://github.com/retconx/scoregdt/assets/97043467/255f0525-11aa-4f9e-bab9-95e5f9ebe5c3)
 
+![Bildschirmfoto 2024-11-06 um 23 32 12](https://github.com/user-attachments/assets/1cf50174-4256-4d35-9593-0054a2d71c93)
+
+
