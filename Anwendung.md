@@ -13,6 +13,13 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/d9f984ef-892c-4af6-bf01-50864887c043)
 
 ### Scoreauswahl für Trendberechnung
+ScoreGDT bietet die Möglichkeit, für die letzten drei Ergebnisse und Interpretationen eines Scores einen Trend (Darstellung im zeitlichen Verlauf) zu erstellen und als PDF-Datei in das Praxisverwaltungssystem zu übertragen. Dazu muss in den _Allgemeinen Einstellungen_ ein Trendverzeichnis ausgewählt werden, in dem die Daten für die Trenderstellung gespeichert werden. Durch Klick auf den Button _Scoreauswahl für Trendberechnung_ können die Scores, für die bereits Trenddaten gespeichert wurden für eine Trendberechnung ausgewählt werden. Wurden bereits Trenddaten mit dem GDT-Tool [GeriGDT](https://github.com/retconx/gerigdt/wiki) (Barthel-Index und Timed "Up and Go"-Test) gespeichert, können diese durch Anhaken der Checkbox in die Trendberechnung einbezogen werden.
+
+![scoreauswahlTrendberechnung](https://github.com/user-attachments/assets/0258bedd-3079-4fc0-99f8-335331886c02)
+
+Nach Klick auf _Ok_ erscheint ein Dialogfenster mit dem Ergebnis der Trendberechnung, das durch Klick auf den Button _Senden_ in Form einer PDF-Datei an das PVS übertragen werden kann. 
+
+![scoreTrend](https://github.com/user-attachments/assets/adc50520-da1f-434c-890b-d39fd0218f13)
 
 ### Score-Favoriten
 Werden nicht alle verfügbaren Scores benötigt bzw. sollen in der Score-Auswahl bei Programmstart aus Übersichtsgründen nicht alle verfügbaren Scores angezeigt werden, können über den Menüpunkt _Favoriten verwalten_ (Menü _Score_) die regelmäßig verwendeten Scores festgelegt werden.
