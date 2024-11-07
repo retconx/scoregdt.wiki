@@ -24,6 +24,8 @@ Ist dieses Häkchen gesetzt, prüft ScoreGDT bei jedem Programmstart, ob eine ne
 
 # Beispiel
 ![einstellungenAllgemein](https://github.com/retconx/scoregdt/assets/97043467/ac2ad74c-be3a-44d5-afcc-a183dbd61d9d)
+![einstellungenAllgemein](https://github.com/user-attachments/assets/a1d378c4-1e3b-416b-8466-2aee095832ca)
+
 
 
 
