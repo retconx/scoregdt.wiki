@@ -21,6 +21,9 @@ Nach Klick auf _Ok_ erscheint ein Dialogfenster mit dem Ergebnis der Trendberech
 
 ![scoreTrend](https://github.com/user-attachments/assets/adc50520-da1f-434c-890b-d39fd0218f13)
 
+![Bildschirmfoto 2024-11-06 um 23 32 12](https://github.com/user-attachments/assets/d50621b5-75b9-4c8b-a34c-4f03859d0d9c)
+
+
 ### Score-Favoriten
 Werden nicht alle verfügbaren Scores benötigt bzw. sollen in der Score-Auswahl bei Programmstart aus Übersichtsgründen nicht alle verfügbaren Scores angezeigt werden, können über den Menüpunkt _Favoriten verwalten_ (Menü _Score_) die regelmäßig verwendeten Scores festgelegt werden.
 
