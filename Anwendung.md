@@ -12,6 +12,8 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/d9f984ef-892c-4af6-bf01-50864887c043)
 
+### Scoreauswahl für Trendberechnung
+
 ### Score-Favoriten
 Werden nicht alle verfügbaren Scores benötigt bzw. sollen in der Score-Auswahl bei Programmstart aus Übersichtsgründen nicht alle verfügbaren Scores angezeigt werden, können über den Menüpunkt _Favoriten verwalten_ (Menü _Score_) die regelmäßig verwendeten Scores festgelegt werden.
 
