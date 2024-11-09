@@ -1,6 +1,6 @@
 Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte Liste der zur Verfügung stehenden bzw. der als Favoriten festgelegten Scores an (siehe unten). Nach Auswahl des entsprechenden Radiobuttons und Klick auf den Ok-Button öffnet sich das Eingabeformular des ausgewählten Scores.
 <br />_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
-<br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendberechnung_ siehe unten.
+<br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
 ![scoreauswahl](https://github.com/user-attachments/assets/2a0a1991-cc8f-468a-96da-3001dc887652)
 
@@ -12,8 +12,8 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 
 ![wells](https://github.com/retconx/scoregdt/assets/97043467/d9f984ef-892c-4af6-bf01-50864887c043)
 
-### Scoreauswahl für Trendberechnung
-ScoreGDT bietet die Möglichkeit, für die letzten drei Ergebnisse und Interpretationen eines Scores einen Trend (Darstellung im zeitlichen Verlauf) zu erstellen und als PDF-Datei in das Praxisverwaltungssystem zu übertragen. Dazu muss in den _Allgemeinen Einstellungen_ ein Trendverzeichnis ausgewählt werden, in dem die Daten für die Trenderstellung gespeichert werden. Durch Klick auf den Button _Scoreauswahl für Trendberechnung_ können die Scores, für die bereits Trenddaten gespeichert wurden für eine Trendberechnung ausgewählt werden. Wurden bereits Trenddaten mit dem GDT-Tool [GeriGDT](https://github.com/retconx/gerigdt/wiki) (Barthel-Index und Timed "Up and Go"-Test) gespeichert, können diese durch Anhaken der Checkbox in die Trendberechnung einbezogen werden.
+### Scoreauswahl für Trendanzeige
+ScoreGDT bietet die Möglichkeit, die letzten drei Ergebnisse und Interpretationen eines Scores als Trend (Darstellung im zeitlichen Verlauf) anzuzeigen und als PDF-Datei in das Praxisverwaltungssystem zu übertragen. Dazu muss in den _Allgemeinen Einstellungen_ ein Trendverzeichnis ausgewählt werden, in dem die Daten für die Trendanzeige gespeichert werden. Durch Klick auf den Button _Scoreauswahl für Trendanzeige_ können die Scores, für die bereits Trenddaten gespeichert wurden, ausgewählt werden. Wurden bereits Trenddaten mit dem GDT-Tool [GeriGDT](https://github.com/retconx/gerigdt/wiki) (Barthel-Index und Timed "Up and Go"-Test) gespeichert, können diese durch Anhaken der Checkbox in die Trendanzeige einbezogen werden.
 
 ![scoreauswahlTrendberechnung](https://github.com/user-attachments/assets/0258bedd-3079-4fc0-99f8-335331886c02)
 
