@@ -15,7 +15,7 @@
 
 ## Infektiologie
 * Centor-Score
-* Gulich
+* Gulich-Score
 * McIsaac-Score
 * qSOFA
 
