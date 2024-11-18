@@ -24,6 +24,7 @@
 * CHA&#x2082;DS&#x2082;-VASc
 * HAS-BLED
 * Marburger Herz-Score
+* PREVENT-Score (CVD)
 * SCORE2
 * SCORE2-Diabetes
 * SCORE2-OP
