@@ -31,6 +31,7 @@
 
 ## Nephrologie
 * CKD-EPI 2021
+* Risikokalkulator Nierenversagen (5 Jahre)
 
 ## Neurologie
 * DemTect
