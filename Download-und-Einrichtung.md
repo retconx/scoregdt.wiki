@@ -4,12 +4,12 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/scoregdt/releases/download/v1.23.1/ScoreGDT.zip
+https://github.com/retconx/scoregdt/releases/download/v1.24.0/ScoreGDT.zip
 ## MacOS
-https://github.com/retconx/scoregdt/releases/download/v1.23.1/ScoreGDT.app.zip
+https://github.com/retconx/scoregdt/releases/download/v1.24.0/ScoreGDT.app.zip
 ## Linux
-https://github.com/retconx/scoregdt/releases/download/v1.23.1/ScoreGDT_ARM64.tar.xz
-https://github.com/retconx/scoregdt/releases/download/v1.23.1/ScoreGDT_x86_64.tar.xz
+https://github.com/retconx/scoregdt/releases/download/v1.24.0/ScoreGDT_ARM64.tar.xz
+https://github.com/retconx/scoregdt/releases/download/v1.24.0/ScoreGDT_x86_64.tar.xz
 # 2. zip-Dateien entpacken
 ## Windows
 zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann ScoreGDT als ausführbare Datei "scolregdt.exe" gestartet werden.
