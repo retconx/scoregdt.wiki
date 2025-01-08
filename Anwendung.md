@@ -1,6 +1,6 @@
 Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte Liste der zur Verfügung stehenden bzw. der als Favoriten festgelegten Scores an (siehe unten). Nach Auswahl des entsprechenden Radiobuttons und Klick auf den Ok-Button öffnet sich das Eingabeformular des ausgewählten Scores.
 <br />**Direktstart mit einem Score ohne vorherige Auswahl:**
-Durch Übergabe eines Score-Namens als Startargument kann die Anzeige des Dialogfensters _Score auswählen_ übersprungen werden. ScoreGDT startet dann direkt mit der Anzeige des gewünschten Score-Formulars.
+Durch Übergabe eines Score-Namens als Startargument kann die Anzeige des Dialogfensters _Score auswählen_ übersprungen werden. ScoreGDT startet dann direkt mit der Anzeige des gewünschten Score-Formulars (z. B. _scoregdt.exe "Deutscher Diabetes Risikotest"_).
 <br /><br />_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 <br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
