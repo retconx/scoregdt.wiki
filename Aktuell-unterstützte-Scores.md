@@ -52,6 +52,9 @@
 * CRB-65
 * Wells
 
+## Psychologie
+* Fagerström-Test
+
 ## Pädiatrie
 * APGAR-Score
 
