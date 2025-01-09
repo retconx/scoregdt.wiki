@@ -3,6 +3,8 @@
 
 ## Endokrinologie
 * ACR TI-RADS
+* Deutscher Diabetes Risikotest
+* FINDRISK
 
 ## Gastroenterologie
 * Child-Pugh-Score
