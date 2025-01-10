@@ -4,7 +4,7 @@ Durch Übergabe eines Score-Namens im Format "stsc:<Scorename>" als Startargumen
 
 ![scoreNameInZwischenablage](https://github.com/user-attachments/assets/32496a04-0265-49d0-a966-a63576dbec33)
 
-<br />_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
+_Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 <br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
 ![scoreauswahl](https://github.com/user-attachments/assets/832e1a2c-de9a-4f03-adba-f24a4afd5624)
