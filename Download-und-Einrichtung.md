@@ -8,8 +8,8 @@ https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT.zip
 ## MacOS
 https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT.app.zip
 ## Linux
-https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT_ARM64.tar
-https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT_x86_64.tar
+https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT_ARM64.tar.gz
+https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT_x86_64.tar.gz
 # 2. zip-Dateien entpacken
 ## Windows
 zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann ScoreGDT als ausführbare Datei "scolregdt.exe" gestartet werden.
@@ -21,7 +21,7 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 
 ## Linux
 1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
-2. Je nach Prozessorarchitektur ScoreGDT_ARM64.tar bzw. ScoreGDT_x86_64.tar herunterladen und in einem beliebigen Verzeichnis entpacken.
+2. Je nach Prozessorarchitektur ScoreGDT_ARM64.tar.gz bzw. ScoreGDT_x86_64.tar.gz herunterladen und in einem beliebigen Verzeichnis entpacken.
 3. Der entpackte Ordner enthält die ausführbare Datei scoregdt.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
