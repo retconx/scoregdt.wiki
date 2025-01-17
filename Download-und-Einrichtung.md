@@ -9,6 +9,7 @@ https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT.zip
 https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT.app.zip
 ## Linux
 https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT_ARM64.tar.gz
+
 https://github.com/retconx/scoregdt/releases/download/v1.25.1/ScoreGDT_x86_64.tar.gz
 # 2. zip-Dateien entpacken
 ## Windows
