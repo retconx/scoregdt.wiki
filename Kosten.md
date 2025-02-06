@@ -3,7 +3,7 @@ Durch Download und Ausführung des [Quellcodes](https://github.com/retconx/score
 
 # Release-Versionen
 Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausführbare Programmdateien /-pakete.
-<br />Für deren Nutzung wird die Angabe einer lebenslangen Arztnummer (LANR) vorausgesetzt, die neben der Vorbeugung einer unkontrolliert unsachgemäßen Nutzung der Software der Erzeugung eines Lizenzschlüssels dient. Dieser ist nur in Kombination mit der angegebenen LANR gültig.
+<br />Für deren Nutzung wird die Angabe einer lebenslangen Arztnummer (LANR) vorausgesetzt, die neben der Vorbeugung einer unkontrolliert unsachgemäßen Nutzung der Software der Erzeugung eines Lizenzschlüssels dient. Dieser ist nur in Kombination mit der angegebenen LANR gültig. Eine Lizenz erlaubt die Nutzung von ScoreGDT innerhalb einer Betriebsstätte. Für die Nutzung als Berufsausübungsgemeinschaft ist somit die Angabe einer LANR ausreichend.
 <br /><br />Für 30 Tage kann eine ScoreGDT Release-Version kostenlos genutzt werden (30-Tage-Lizenz). 
 <br /><br />Eine 365 Tage gültige Lizenz kann für 75 € erworben werden. Bei inflationsgeschützter Bezahlung in Bitcoin, auch via Lightning-Netzwerk, wird ein Rabatt von 10% gewährt.
 <br />_Hinweis: Aufgrund des höheren Softwarepflegeaufwands (Anpassungen eventueller Änderungen bei den Scores, Hinzufügen neuer Scores...) steht im Unterschied zu den anderen GDT-Tools keine unbefristete Lizenz zur Verfügung._
