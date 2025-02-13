@@ -62,4 +62,7 @@
 * ACR/EULAR PMR
 * ACR/EULAR RA
 
+## Urologie
+* International Prostate Symptom Score (IPSS)
+
 <br />Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
