@@ -5,6 +5,7 @@
 * ACR TI-RADS
 * Deutscher Diabetes Risikotest
 * FINDRISK
+* EU TI-RADS
 
 ## Gastroenterologie
 * Child-Pugh-Score
