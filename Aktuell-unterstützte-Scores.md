@@ -60,8 +60,11 @@
 * APGAR-Score
 
 ## Rheumatologie 
-* ACR/EULAR PMR
+* ACR/EULAR PMR (mit Ultraschall)
+* ACR/EULAR PMR (ohne Ultraschall)
 * ACR/EULAR RA
+* DAS28 - BSG
+* DAS28 - CRP
 
 ## Urologie
 * International Prostate Symptom Score (IPSS)
