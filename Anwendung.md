@@ -3,6 +3,8 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 
 ![scoreauswahl](https://github.com/user-attachments/assets/692c9b4f-b453-4a9c-a7e9-a2f5cbc2768a)
 
+Über den Button _Score-Favoriten verwalten_ gelangen Sie in die Favoritenverwaltung. Hier können Sie festlegen, welche Scores im Scoreauswahlfenster angezeigt bzw. ausgeblendet werden sollen.
+
 _Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 
 <br />**Direktstart mit einem Score ohne vorherige Auswahl:**
