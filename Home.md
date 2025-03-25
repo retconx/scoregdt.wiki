@@ -14,7 +14,7 @@ https://github.com/retconx/scoregdt/assets/97043467/bc469581-0c7d-4301-8392-f0c0
 <br /><br />_Score-Auswahl_ ([Aktuell unterstützte Scores](https://github.com/retconx/scoregdt/wiki/Aktuell-unterst%C3%BCtzte-Scores))
 <br /> Vorschläge und Wünsche bitte per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch)
 
-![scoreauswahl](https://github.com/user-attachments/assets/a94ebddc-1952-4dbd-9f34-8acd813c3f96)
+![scoreauswahl](https://github.com/user-attachments/assets/8384e740-2c9d-4bed-8a37-1256c0f20f25)
 
 _Score-Formular_
 
