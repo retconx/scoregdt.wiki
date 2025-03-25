@@ -7,7 +7,7 @@ Durch Übergabe eines Score-Namens im Format "stsc:<Scorename>" als Startargumen
 _Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 <br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
-![scoreauswahl](https://github.com/user-attachments/assets/832e1a2c-de9a-4f03-adba-f24a4afd5624)
+![scoreauswahl](https://github.com/user-attachments/assets/692c9b4f-b453-4a9c-a7e9-a2f5cbc2768a)
 
 Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt.
 <br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt.
