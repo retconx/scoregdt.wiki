@@ -1,9 +1,9 @@
 Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte Liste der zur Verfügung stehenden bzw. der als Favoriten festgelegten Scores an. Nach Auswahl des entsprechenden Radiobuttons und Klick auf den Ok-Button öffnet sich das Eingabeformular des ausgewählten Scores.
+<br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
 ![scoreauswahl](https://github.com/user-attachments/assets/692c9b4f-b453-4a9c-a7e9-a2f5cbc2768a)
 
 _Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
-<br /><br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
 <br />**Direktstart mit einem Score ohne vorherige Auswahl:**
 Durch Übergabe eines Score-Namens im Format "stsc:<Scorename>" als Startargument kann die Anzeige des Dialogfensters _Score auswählen_ übersprungen werden. ScoreGDT startet dann direkt mit der Anzeige des gewünschten Score-Formulars. Enthält der Score-Name Leer- oder Sonderzeichen, muss er modifiziert als Startargument übergeben werden um als solcher erkannt zu werden. Nutzen Sie daher die Funktion _Scorename als Startargument in die Zwischenablage kopieren_ im Menü _Scores_ um das vollständige Startargument in die Zwischenablage zu kopieren. Dieses kann dann an entsprechender Stelle in den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden
