@@ -24,6 +24,7 @@
 
 ## Kardiologie
 * ASCVD-Score
+* CHA&#x2082;DS&#x2082;-VA
 * CHA&#x2082;DS&#x2082;-VASc
 * HAS-BLED
 * Marburger Herz-Score
