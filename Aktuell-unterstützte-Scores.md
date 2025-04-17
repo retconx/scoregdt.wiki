@@ -13,6 +13,9 @@
 * MELD 2016
 * Morbus Crohn-Aktivitätsindex (CDAI)
 
+## Geriatrie
+* MAGIC
+
 ## Gynäkologie
 * Bishop-Score
 
