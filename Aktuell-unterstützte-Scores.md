@@ -32,6 +32,7 @@
 * HAS-BLED
 * Marburger Herz-Score
 * PREVENT-Score (CVD)
+* RF-CL-Modell
 * SCORE2
 * SCORE2-Diabetes
 * SCORE2-OP
