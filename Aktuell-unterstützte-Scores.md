@@ -9,6 +9,7 @@
 
 ## Gastroenterologie
 * Child-Pugh-Score
+* Ganzoni-Formel
 * FIB-4
 * MELD 2016
 * Morbus Crohn-Aktivitätsindex (CDAI)
