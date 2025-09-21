@@ -9,6 +9,7 @@
 
 ## Gastroenterologie
 * Child-Pugh-Score
+* Fatty Liver Index
 * FIB-4
 * Ganzoni-Formel
 * MELD 2016
