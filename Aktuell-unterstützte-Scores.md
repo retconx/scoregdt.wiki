@@ -47,6 +47,8 @@
 * DemTect
 * Epworth Sleepiness Scale (ESS)
 * MMST
+* Neuropathie-Defizit-Score (NDS)
+* Neuropathie-Symptom-Score (NSS)
 * PHQ-9
 * sv-MADRS
 
