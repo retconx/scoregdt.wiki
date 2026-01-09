@@ -1,6 +1,6 @@
 Über "Externe Aufträge" in der blauen Leiste links, dann "Geräteverwaltung" in der braunen Leiste rechts (Administratorrechte erforderlich) gelangen Sie in die Geräteverwaltung. Legen Sie über "Neu" in der braunen Leiste rechts ein neues Gerät an und konfigurieren Sie dieses wie folgt:
 <br /><br />
-<img width="1564" height="390" alt="gdtT2medGeraetUndMessung" src="https://github.com/user-attachments/assets/c1fd0d54-4d05-4d8e-9e09-d903be81db54" />
+<img alt="gdtT2medGeraetUndMessung" src="https://github.com/user-attachments/assets/c1fd0d54-4d05-4d8e-9e09-d903be81db54" />
 
 <img width="1564" height="373" alt="gdtT2medGeraeteanbindung" src="https://github.com/user-attachments/assets/b2e7169c-39f7-48a4-bcec-6e333283132b" />
 
