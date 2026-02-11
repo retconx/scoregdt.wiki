@@ -25,6 +25,7 @@
 * Centor-Score
 * Gulich-Score
 * McIsaac-Score
+* PEN-FAST
 * qSOFA
 
 ## Kardiologie
