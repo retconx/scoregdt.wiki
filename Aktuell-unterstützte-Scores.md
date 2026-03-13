@@ -17,6 +17,7 @@
 
 ## Geriatrie
 * MAGIC
+* Uhrentest (Shulman)
 
 ## Gynäkologie
 * Bishop-Score
