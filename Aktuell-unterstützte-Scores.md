@@ -62,6 +62,7 @@
 * ACT
 * CAT
 * CRB-65
+* Lungenkrebsscreening-Einschlusskriterien
 * Wells
 
 ## Psychologie
