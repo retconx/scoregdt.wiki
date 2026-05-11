@@ -10,7 +10,7 @@ https://github.com/retconx/scoregdt/releases/download/v1.39.1/ScoreGDT.app.zip
 ## Linux
 https://github.com/retconx/scoregdt/releases/download/v1.39.1/ScoreGDT_ARM64.tar.gz
 
-https://github.com/retconx/scoregdt/releases/download/v1.39.1/ScoreGDT_x86_64.tar.gz _demnächst verfügbar_
+https://github.com/retconx/scoregdt/releases/download/v1.39.1/ScoreGDT_x86_64.tar.gz _(demnächst verfügbar)_
 # 2. zip-Dateien entpacken
 ## Windows
 zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann ScoreGDT als ausführbare Datei "scolregdt.exe" gestartet werden.
