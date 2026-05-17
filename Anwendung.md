@@ -10,7 +10,7 @@ _Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E
 <br />**Direktstart mit einem Score ohne vorherige Auswahl:**
 Durch Übergabe eines Score-Namens im Format "stsc:<Scorename>" als Startargument kann die Anzeige des Dialogfensters _Score auswählen_ übersprungen werden. ScoreGDT startet dann direkt mit der Anzeige des gewünschten Score-Formulars. Enthält der Score-Name Leer- oder Sonderzeichen, muss er modifiziert als Startargument übergeben werden um als solcher erkannt zu werden. Nutzen Sie daher die Funktion _Startargument für Programmstart mit Score generieren_ im Menü _Scores_. Im sich öffnenden Dialogfenster besteht die Möglichkeit, eine alternative GDT-ID für ScoreGDT für den Programmstart mit Startargument anzugeben, um GDT-Konflikte des Praxisverwaltungssystems (PVS) zu vermeiden. Durch Klick auf den Button _In Zwischenablage kopieren_ wird das Startargument in die Zwischenablage kopiert und kann an entsprechender Stelle in den GDT-Einstellungen des PVS eingetragen werden
 
-<img alt="scoreNameInZwischenablage" src="https://github.com/user-attachments/assets/288332e1-b636-4ee3-9cb7-0fb00c5b5578" />
+<img alt="scoreNameInZwischenablage" src="https://github.com/user-attachments/assets/8c9e33e2-f1a6-4cef-9e76-0c6351de7cd3" />
 
 Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt.
 <br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt.
