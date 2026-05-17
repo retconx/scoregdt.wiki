@@ -8,9 +8,9 @@ Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte 
 _Anmerkung: Gerne werden Wünsche für die Implementierung weiterer Scores per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=ScoreGDT-Wunsch) entgegengenommen._
 
 <br />**Direktstart mit einem Score ohne vorherige Auswahl:**
-Durch Übergabe eines Score-Namens im Format "stsc:<Scorename>" als Startargument kann die Anzeige des Dialogfensters _Score auswählen_ übersprungen werden. ScoreGDT startet dann direkt mit der Anzeige des gewünschten Score-Formulars. Enthält der Score-Name Leer- oder Sonderzeichen, muss er modifiziert als Startargument übergeben werden um als solcher erkannt zu werden. Nutzen Sie daher die Funktion _Scorename als Startargument in die Zwischenablage kopieren_ im Menü _Scores_ um das vollständige Startargument in die Zwischenablage zu kopieren. Dieses kann dann an entsprechender Stelle in den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden
+Durch Übergabe eines Score-Namens im Format "stsc:<Scorename>" als Startargument kann die Anzeige des Dialogfensters _Score auswählen_ übersprungen werden. ScoreGDT startet dann direkt mit der Anzeige des gewünschten Score-Formulars. Enthält der Score-Name Leer- oder Sonderzeichen, muss er modifiziert als Startargument übergeben werden um als solcher erkannt zu werden. Nutzen Sie daher die Funktion _Startargument für Programmstart mit Score generieren_ im Menü _Scores_ um das vollständige Startargument in die Zwischenablage zu kopieren. Dieses kann dann an entsprechender Stelle in den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden
 
-![scoreNameInZwischenablage](https://github.com/user-attachments/assets/32496a04-0265-49d0-a966-a63576dbec33)
+<img alt="scoreNameInZwischenablage" src="https://github.com/user-attachments/assets/288332e1-b636-4ee3-9cb7-0fb00c5b5578" />
 
 Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelten PatientInnendaten angezeigt.
 <br />Unterhalb davon befindet sich das auzufüllende Score-Formular. Durch Klick auf den Button _Score berechnen_ wird das Ergebnis angezeigt.
