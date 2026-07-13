@@ -18,7 +18,7 @@ https://github.com/retconx/scoregdt/assets/97043467/bc469581-0c7d-4301-8392-f0c0
 
 _Score-Formular_
 
-![chadsvasc](https://github.com/retconx/scoregdt/assets/97043467/e4d99b0b-e8a2-4eba-bbd8-7af4c2d4e300)
+<img alt="chadsva_windows" src="https://github.com/user-attachments/assets/8a933fee-143a-4348-b02d-4843985400f1" />
 
 _Score-Ergebnis als PDF-Datei_
 
