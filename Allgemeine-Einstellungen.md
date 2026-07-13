@@ -18,6 +18,9 @@ ScoreGDT bietet die Möglichkeit, die letzten drei Ergebnisse und Interpretation
 ## Bereichsgrenzen erzwingen
 Ist dieses Häkchen gesetzt, wird für die Berechnung des Scores das Einhalten eventuell vorhandener Bereichsgrenzen erzwungen. Liegen eingetragene Werte außerhalb der Grenzen, kann der Score nicht berechnet werden und es erscheint ein entsprechender Hinweis.
 
+## Kommentar auf PDF übernehmen
+Ist dieses Häkchen gesetzt, wird der Kommentartext nicht nur an das PVS übertragen, sondern erscheint auch auf dem PDF-Dokument.
+
 # Updates
 
 ## Updater-Pfad
@@ -27,7 +30,7 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 Ist dieses Häkchen gesetzt, prüft ScoreGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
 
 # Beispiel
-![einstellungenAllgemein](https://github.com/user-attachments/assets/a1d378c4-1e3b-416b-8466-2aee095832ca)
+<img alt="einstellungenAllgemein" src="https://github.com/user-attachments/assets/922d1ffb-e31b-49b1-a0af-e30026b7920b" />
 
 
 
