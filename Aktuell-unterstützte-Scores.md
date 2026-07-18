@@ -37,6 +37,7 @@
 * HAS-BLED
 * Marburger Herz-Score
 * PREVENT-Score (CVD)
+* RCRI
 * RF-CL-Modell
 * SCORE2
 * SCORE2-Diabetes
@@ -65,6 +66,7 @@
 * CAT
 * CRB-65
 * Lungenkrebsscreening-Einschlusskriterien
+* STOP-BANG
 * Wells
 
 ## Psychologie
