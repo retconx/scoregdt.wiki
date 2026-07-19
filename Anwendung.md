@@ -24,7 +24,7 @@ Im Score-Formular werden oben die vom Praxisverwaltungssystem (PVS) übermittelt
 ScoreGDT bietet die Möglichkeit, die letzten drei Ergebnisse und Interpretationen eines Scores* als Trend (Darstellung im zeitlichen Verlauf) anzuzeigen und als PDF-Datei in das Praxisverwaltungssystem zu übertragen. Dazu muss in den _Allgemeinen Einstellungen_ ein Trendverzeichnis ausgewählt werden, in dem die Daten für die Trendanzeige gespeichert werden. Durch Klick auf den Button _Scoreauswahl für Trendanzeige_ können die Scores, für die bereits Trenddaten gespeichert wurden, ausgewählt werden. Wurden bereits Trenddaten mit dem GDT-Tool [GeriGDT](https://github.com/retconx/gerigdt/wiki) (Barthel-Index und Timed "Up and Go"-Test) gespeichert, können diese durch Anhaken der Checkbox in die Trendanzeige einbezogen werden.
 <br />* Ab Einrichtung eines Trendverzeichnisses; frühere Score-Ergebnisse werden nicht berücksichtigt.
 
-<img width="1102" height="964" alt="scoreauswahlTrendberechnung" src="https://github.com/user-attachments/assets/cbee23ff-4042-4f77-a053-0e2c9fdaed77" />
+<img alt="scoreauswahlTrendberechnung" src="https://github.com/user-attachments/assets/cbee23ff-4042-4f77-a053-0e2c9fdaed77" />
 
 Nach Klick auf _Ok_ erscheint ein Dialogfenster mit dem Ergebnis der Trendberechnung. Die Trends werden dabei nach medizinischer Fachrichtung sortiert dargestellt.
 
