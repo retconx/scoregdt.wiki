@@ -1,7 +1,7 @@
 Nach dem Start bietet ScoreGDT eine nach medizinischer Fachrichtung unterteilte Liste der zur Verfügung stehenden bzw. der als Favoriten festgelegten Scores an. Nach Auswahl des entsprechenden Radiobuttons und Klick auf den Ok-Button öffnet sich das Eingabeformular des ausgewählten Scores.
 <br />Zur Funktion des Buttons _Scoreauswahl für Trendanzeige_ siehe unten.
 
-![scoreauswahl](https://github.com/user-attachments/assets/692c9b4f-b453-4a9c-a7e9-a2f5cbc2768a)
+<img alt="scoreauswahl" src="https://github.com/user-attachments/assets/b3c4d095-2c6c-4683-a67a-609ba2911dd6" />
 
 Über den Button _Score-Favoriten verwalten_ gelangen Sie in die Favoritenverwaltung. Hier können Sie festlegen, welche Scores im Scoreauswahlfenster angezeigt bzw. ausgeblendet werden sollen (siehe unten).
 
