@@ -15,8 +15,7 @@ https://github.com/retconx/scoregdt/assets/97043467/bc469581-0c7d-4301-8392-f0c0
 
 <img alt="scoreauswahl" src="https://github.com/user-attachments/assets/3f6201e5-6c1c-4634-beb3-8a8ca25759f5" />
 
-
-_Score-Formular_
+<br /><br />_Score-Formular_
 <img alt="chadsva_mac" src="https://github.com/user-attachments/assets/9dae1995-e78a-4107-a866-84c499e3105a" />
 
 
