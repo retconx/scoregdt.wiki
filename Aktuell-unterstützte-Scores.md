@@ -34,6 +34,7 @@
 * ASCVD-Score
 * CHA&#x2082;DS&#x2082;-VA
 * CHA&#x2082;DS&#x2082;-VASc
+* DLCN
 * HAS-BLED
 * Marburger Herz-Score
 * PREVENT-Score (CVD)
