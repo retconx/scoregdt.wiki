@@ -1,5 +1,5 @@
 ## Deinstallation von ScoreGDT
-Da kein Installationsprozess erfolgt, kann ScoeGDT einfach durch 
+Da kein Installationsprozess erfolgt, kann ScoreGDT einfach durch 
 * Löschen des Programmverzeichnisses (Windows/Linux) bzw. des .app-Bundels (MacOS),
 * Löschen des im Einstellungsmenüpunkt "Allgemeine Einstellungen" festgelegten Archivierungsverzeichnisses sowie
 * Löschen der Datei "config.ini" vollständig entfernt werden. Diese befindet sich im Verzeichnis:
