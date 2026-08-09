@@ -11,4 +11,4 @@
 <br /><br />
 
 **Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu DemisGDT.app, wird als Parameter eingetragen:
-![Bildschirmfoto 2024-03-20 um 10 20 09](https://github.com/retconx/scoregdt/assets/97043467/59b3c6b0-0372-44e1-9d7a-ec61524a6f56)
+<img alt="Bildschirmfoto 2026-08-09 um 21 34 52" src="https://github.com/user-attachments/assets/aae27698-be51-4883-b76c-640de3b227f4" />
