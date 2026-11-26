@@ -52,6 +52,8 @@
 ## Neurologie
 * DemTect
 * Epworth Sleepiness Scale (ESS)
+* MARS+
+* MIDAS
 * MMST
 * Neuropathie-Defizit-Score (NDS)
 * Neuropathie-Symptom-Score (NSS)
